@@ -15,10 +15,11 @@ This directory tracks resources for the full host journey. Items not yet availab
 | Official Ignite //localhost Meetup group | Find an event or manage an assigned co-hosted event | Link pending confirmation |
 | Program overview briefing | Understand the host lifecycle | Pending |
 | Know Before You Host deck and recording | Prepare venue, content, labs, delivery, and closeout | Session dates, deck, and recording pending confirmation |
-| [Microsoft Ignite content packs](../content-catalog/README.md) | Choose a content pack | Available; subject to change until December 7, 2026 |
+| [Microsoft Ignite content packs](../content-catalog/README.md) | Choose a content pack | Available (finalized) |
+| Host lab request form | Confirm the preset lab you plan to run | Link pending |
 | Skillable instructor and attendee guides | Prepare and facilitate labs | Pending |
 | Skillable support details | Resolve platform access and lab issues | Contact [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com) for now; Ignite-specific contact, hours, and escalation are pending |
-| Marketing toolkit | Promote using approved branding | Link pending confirmation |
+| Social toolkit | Promote using approved branding | localhost Teams channel, or request it from [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com) |
 | [Attendee check-in instructions](../docs/05-deliver-event.md#check-in-and-attendance) | Scan attendee tickets with the Meetup mobile app; walk-ins must register before participating | Available in this repository |
 | Plain Sight post-event report and reimbursement form | Report results and request eligible reimbursement | Pending |
 | Required invoice template | Provide bank information and itemized receipts for reimbursement | Pending |

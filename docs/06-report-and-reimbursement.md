@@ -44,7 +44,7 @@ Incomplete reporting, missing receipts, missed deadlines, or failure to meet pro
 
 ## Follow Up With Your Community
 
-Thank attendees and contributors, share permitted materials, and invite attendees to future community activities. A LinkedIn recap with highlights, photos, and takeaways is encouraged. Use **#Ignitelocalhost** and respect attendee privacy.
+Thank attendees and contributors, share permitted materials, and invite attendees to future community activities. A LinkedIn recap with highlights, photos, and takeaways is encouraged. Use **#MSIgnitelocalhost** and respect attendee privacy.
 
 ## Questions and Exceptions
 

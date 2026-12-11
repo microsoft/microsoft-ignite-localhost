@@ -107,13 +107,13 @@ View published events in the official Meetup group to identify nearby activities
 
 ### What content will Microsoft provide, and when?
 
-A curated catalog of official Ignite breakout sessions (45 minutes each) and instructor-led labs (75 minutes each) is available. The [content pack page](../content-catalog/README.md) lists the packs. Content packs are subject to change until December 7, 2026, when the catalog is finalized.
+A curated catalog of official Ignite breakout sessions (45 minutes each) and instructor-led labs (75 minutes each) is available. The [content pack page](../content-catalog/README.md) lists the packs. Content packs are finalized. If a lab becomes unavailable due to a technical issue, we’ll notify hosts and help them plan an alternative.
 
 Materials will be added progressively as they are finalized, and the program team will notify hosts as resources become available. Resource availability does not replace the requirement for Microsoft to authorize publication.
 
 ### Do I need to cover every Ignite topic?
 
-No. Choose a [curated content pack](../content-catalog/README.md) that fits your community, using its recommended sessions or listed options. Content packs are subject to change until December 7, 2026, when the catalog is finalized. The standard format is two breakouts and one technical lab.
+No. Choose a [curated content pack](../content-catalog/README.md) that fits your community, using its recommended sessions or listed options. Content packs are finalized. If a lab becomes unavailable due to a technical issue, we’ll notify hosts and help them plan an alternative. The standard format is two breakouts and one technical lab.
 
 ### Can I add my own examples?
 
@@ -184,7 +184,7 @@ As a co-host, you can monitor Meetup registrations and RSVPs. Continue promoting
 
 ### What branding can I use?
 
-Use only Microsoft-provided Ignite //localhost branded templates and promotional assets. Do not create unapproved program branding. The marketing toolkit link is pending.
+Use only Microsoft-provided Ignite //localhost branded templates and promotional assets. Do not create unapproved program branding or unapproved custom program content. The social toolkit is available in the localhost Teams channel. If you can’t access the Teams channel or choose not to, email [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com) to request the social toolkit directly. Tag your posts with **#MSIgnitelocalhost**.
 
 
 ## Funding and Reimbursement
@@ -254,13 +254,13 @@ All approved hosts are expected to report, including those not requesting reimbu
 
 ### Should I share a public recap?
 
-Yes, sharing highlights, photos, and takeaways on LinkedIn is encouraged. Use **#Ignitelocalhost** and share follow-up resources with attendees.
+Yes, sharing highlights, photos, and takeaways on LinkedIn is encouraged. Use **#MSIgnitelocalhost** and share follow-up resources with attendees.
 
 ### What support is available?
 
 The Microsoft Community Programs team will offer program guidance sessions, email support, and planning resources through this repository. Know Before You Host attendance remains optional and strongly encouraged.
 
-Office-hours availability, KBYH session dates, and host Teams-channel access are pending confirmation.
+Office-hours availability and KBYH session dates are pending confirmation.
 
 Email [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com) with questions, exceptions, or escalations. The program team generally acknowledges or responds within one business day. Specialized requests and exceptions may take longer to resolve.
 

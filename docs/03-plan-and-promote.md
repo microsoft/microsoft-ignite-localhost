@@ -18,9 +18,9 @@ Microsoft creates an unpublished draft after approval and invites you as a co-ho
 
 ## Choose a Focused Agenda
 
-Choose a [curated content pack](../content-catalog/README.md) for your audience, using its recommended sessions or listed options. Content packs are subject to change until December 7, 2026, when the catalog is finalized. See the [technical lab guide](../labs/README.md) for preparation.
+Choose a [curated content pack](../content-catalog/README.md) for your audience, using its recommended sessions or listed options. Content packs are finalized. If a lab becomes unavailable due to a technical issue, we’ll notify hosts and help them plan an alternative. See the [technical lab guide](../labs/README.md) for preparation.
 
-The standard format is two 45-minute breakouts and one 75-minute technical lab. The learning activities take 2 hours 45 minutes.
+The standard format is two 45-minute breakouts and one 75-minute technical lab. **Each event can include only one lab session, so a breakout cannot be replaced with a second lab.** The learning activities take 2 hours 45 minutes.
 
 The suggested event duration is 3 to 4 hours. Include arrivals, transitions, breaks, Q&A, and networking.
 
@@ -36,7 +36,7 @@ After publication is authorized and your official page is published:
 - Monitor RSVPs and continue outreach as the event approaches.
 - Send reminders with venue access, start time, and laptop requirements where applicable.
 
-The [resource directory](../resources/README.md) tracks the marketing toolkit's availability.
+The social toolkit is available in the localhost Teams channel. If you can’t access the Teams channel or choose not to, email [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com) to request the social toolkit directly. Tag your posts with **#MSIgnitelocalhost**.
 
 You may promote the official event through your existing Meetup group. You may also invite prospective attendees from a previously planned community event. You must still apply and receive approval, use approved content, and meet program requirements. All attendees must register through the official Microsoft-created Ignite //localhost event page.
 
