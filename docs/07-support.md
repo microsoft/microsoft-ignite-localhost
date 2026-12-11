@@ -24,7 +24,7 @@ The program team generally acknowledges or responds within one business day. Req
 
 The Microsoft Community Programs team will offer program guidance sessions. See [event readiness](04-event-readiness.md#know-before-you-host) for the optional Know Before You Host sessions.
 
-**Office-hours availability and host Teams-channel access are pending confirmation.** Do not assume either is available.
+**Office-hours availability is pending confirmation.**
 
 ## Skillable Support
 

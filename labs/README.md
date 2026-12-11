@@ -32,6 +32,8 @@ Hosted Skillable environments are intended for use during the in-person events a
 
 ## Prepare Before Event Day
 
+Once the form is available, hosts must submit the completed lab request form to [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com) to confirm the preset lab they plan to run. The form link is pending.
+
 1. **Confirm assignments and access.** Watch for instructor credentials, lab assignments, access links, and training keys. The program team will confirm the communications schedule.
 2. **Read the full instructions.** Understand objectives, attendee flow, timing, prerequisites, and restrictions.
 3. **Complete a full dry run at least one day in advance.** Test provisioning, exercises, the learner experience, and expected timing. Instructor login alone is not sufficient.

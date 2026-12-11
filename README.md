@@ -10,6 +10,8 @@ This resource hub is the starting point for hosting an event, preparing to deliv
 
 **Events run January 11 to February 15, 2027 and must be free and fully in person.** Initial host applications close December 30, 2026. Confirmed venue details and resubmission of existing pending applications are due January 8, 2027.
 
+**#MSIgnitelocalhost**
+
 ## What Would You Like to Do?
 
 | I'm... | Start here | What you'll find |
@@ -17,7 +19,7 @@ This resource hub is the starting point for hosting an event, preparing to deliv
 | Interested in hosting | [Understand the program](docs/01-program-overview.md), then [apply](docs/02-apply-and-approval.md) | Eligibility, requirements, benefits, dates, and the application process |
 | Waiting on venue confirmation | [Update a pending application](docs/02-apply-and-approval.md#if-your-application-is-pending-a-venue) | Save and reuse your Plain Sight link, add venue details, and resubmit |
 | Approved to host | [Plan your event](docs/03-plan-and-promote.md), then [get event-ready](docs/04-event-readiness.md) | Meetup, logistics, agenda, venue checks, and readiness guidance |
-| Preparing a breakout | [Microsoft Ignite content](content-catalog/README.md) | Content packs (subject to change until December 7, 2026), presenter preparation, and content-use rules |
+| Preparing a breakout | [Microsoft Ignite content](content-catalog/README.md) | Finalized content packs, presenter preparation, and content-use rules |
 | Facilitating a lab | [Hands-on labs and Skillable](labs/README.md) | Requests, instructor readiness, attendee access, and troubleshooting |
 | Hosting soon | [Event-day delivery](docs/05-deliver-event.md) | Check-in, the attendee experience, timing, photos, and contingencies |
 | Finished hosting | [Report and request reimbursement](docs/06-report-and-reimbursement.md) | Attendance, reporting, receipts, reimbursement, and follow-up |

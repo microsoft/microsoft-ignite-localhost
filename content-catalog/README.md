@@ -5,7 +5,7 @@
 [← Back to the resource hub](../README.md)
 
 > [!NOTE]
-> Content packs are subject to change until December 7, 2026, when the catalog is finalized.
+> Content packs are finalized. If a lab becomes unavailable due to a technical issue, we’ll notify hosts and help them plan an alternative.
 
 Ignite //localhost uses an intentionally curated content selection from the Ignite 2026 catalog. The 11 prepared content packs follow the same Ignite topics so you can easily select a topic that best fits you and your community.
 
@@ -31,7 +31,7 @@ Ignite //localhost uses an intentionally curated content selection from the Igni
 | [Security — Microsoft Defender + Agent 365](#security--microsoft-defender--agent-365) | [Microsoft IQ](#microsoft-iq) |
 | [Copilot — Copilot Cowork](#copilot--copilot-cowork) |  |
 
-Session links go to the official Ignite session pages.
+Breakout links open the official Ignite session pages. Lab links open GitHub repositories with instructions, code, and other materials to help you review and prepare. They are not the hosted lab environments attendees will use at your event. Follow the event-specific access instructions when provided.
 
 ## Hero Content Packs
 
@@ -47,7 +47,7 @@ Take an agent from local code to hosted, traced and evaluated in Microsoft Found
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK240 | [Build and scale the next generation of AI agents in Microsoft Foundry](https://ignite.microsoft.com/en-US/sessions/BRK240) |
 | 2&nbsp;·&nbsp;Breakout | BRK253 | [Operate AI at enterprise scale with Microsoft Foundry](https://ignite.microsoft.com/en-US/sessions/BRK253) |
-| 3&nbsp;·&nbsp;Lab | LAB667 | [Building multi-agent systems. Lost in San Francisco](https://ignite.microsoft.com/en-US/sessions/1787856872827001h7lI-1791819685511001Ffiq) |
+| 3&nbsp;·&nbsp;Lab | LAB667 | [Building multi-agent systems. Lost in San Francisco](https://github.com/microsoft/ignite26-LAB667) |
 
 **Alternates for BRK253**
 
@@ -68,7 +68,7 @@ See where agents end and workflows begin in Copilot Studio, built live from star
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK258 | [Agentic automation: How Copilot Studio blends workflows and agents](https://ignite.microsoft.com/en-US/sessions/BRK258) |
 | 2&nbsp;·&nbsp;Breakout | BRK259 | [See how the Microsoft Copilot harness powers Copilot Studio](https://ignite.microsoft.com/en-US/sessions/BRK259) |
-| 3&nbsp;·&nbsp;Lab | LAB665 | [See how far one agent goes in Copilot Studio](https://ignite.microsoft.com/en-US/sessions/1787856872507001hCm3-1791823611787001av44) |
+| 3&nbsp;·&nbsp;Lab | LAB665 | [See how far one agent goes in Copilot Studio](https://github.com/microsoft/ignite26-LAB665) |
 
 **Alternates for BRK259**
 
@@ -88,7 +88,7 @@ Apps now come from Cowork, Copilot Studio, Lovable and VS Code, and Copilot Mana
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK378 | [Host apps from anywhere with the new Copilot Managed Runtime](https://ignite.microsoft.com/en-US/sessions/BRK378) |
 | 2&nbsp;·&nbsp;Breakout | BRK382 | [Deploy solutions at scale with Power Platform or Copilot Managed Runtime](https://ignite.microsoft.com/en-US/sessions/BRK382) |
-| 3&nbsp;·&nbsp;Lab | LAB668 | [Host apps from anywhere with the new Copilot Managed Runtime](https://ignite.microsoft.com/en-US/sessions/1787856872664001h9vH-1791823782842001aU9x) |
+| 3&nbsp;·&nbsp;Lab | LAB668 | [Host apps from anywhere with the new Copilot Managed Runtime](https://github.com/microsoft/ignite26-LAB668) |
 
 **Alternates for BRK382**
 
@@ -108,7 +108,7 @@ Find overshared sensitive data with Purview data risk assessments and DLP for Co
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK211 | [Secure and Govern Microsoft Copilot Chat and Cowork](https://ignite.microsoft.com/en-US/sessions/BRK211) |
 | 2&nbsp;·&nbsp;Breakout | BRK347 | [Microsoft Purview: Scale data protection with sensitivity labels](https://ignite.microsoft.com/en-US/sessions/BRK347) |
-| 3&nbsp;·&nbsp;Lab | LAB685 | [Deploy Copilot with confidence: Find & protect exposed sensitive data](https://ignite.microsoft.com/en-US/sessions/1787856874461001hhwp-1791588127500001CxpF) |
+| 3&nbsp;·&nbsp;Lab | LAB685 | [Deploy Copilot with confidence: Find & protect exposed sensitive data](https://github.com/microsoft/ignite26-LAB685) |
 
 **Alternates for BRK347**
 
@@ -128,7 +128,7 @@ Get the agent estate under control with Agent 365: clean up ownerless agents, as
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK345 | [Master Agent Governance with Agent 365](https://ignite.microsoft.com/en-US/sessions/BRK345) |
 | 2&nbsp;·&nbsp;Breakout | BRK340 | [A Zero Trust approach to securing AI runtime with Microsoft Defender](https://ignite.microsoft.com/en-US/sessions/BRK340) |
-| 3&nbsp;·&nbsp;Lab | LAB684 | [Zero Trust for AI: Securing Agents in Your Organization](https://ignite.microsoft.com/en-US/sessions/1787856874301001hUb1-1791826475702001itvu) |
+| 3&nbsp;·&nbsp;Lab | LAB684 | [Zero Trust for AI: Securing Agents in Your Organization](https://github.com/microsoft/ignite26-LAB684) |
 
 **Alternates for BRK345**
 
@@ -149,7 +149,7 @@ Watch Copilot Cowork plan and run multi-step work with skills, plugins, browser 
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK205 | [Beyond Chat: Delegate Complex Work with Copilot Cowork](https://ignite.microsoft.com/en-US/sessions/BRK205) |
 | 2&nbsp;·&nbsp;Breakout | BRK220 | [Copilot Connectors: Unlock your enterprise knowledge and workflows](https://ignite.microsoft.com/en-US/sessions/BRK220) |
-| 3&nbsp;·&nbsp;Lab | LAB652 | [Delegate complex work: Hands-on with Copilot Cowork](https://ignite.microsoft.com/en-US/sessions/1787856870961001hIvi-1791820975143001CyF5) |
+| 3&nbsp;·&nbsp;Lab | LAB652 | [Delegate complex work: Hands-on with Copilot Cowork](https://github.com/microsoft/ignite26-LAB652) |
 
 **Alternates for BRK220**
 
@@ -171,7 +171,7 @@ Catch up on Windows Server, from hotpatching and in-place upgrades to the 2016 e
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK418 | [What’s new and what’s next for Windows Server](https://ignite.microsoft.com/en-US/sessions/BRK418) |
 | 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK413** [Govern, secure, and operate anywhere with Azure Arc](https://ignite.microsoft.com/en-US/sessions/BRK413)<br>**BRK419** [From VMware to Hyper-V: Hyperscale virtualization in your datacenter](https://ignite.microsoft.com/en-US/sessions/BRK419)<br>**BRK449** [Modernize Windows Server apps with no code rewrite to App Service](https://ignite.microsoft.com/en-US/sessions/BRK449)<br>**BRK409** [Modernize faster with AI-powered discovery, planning, and execution](https://ignite.microsoft.com/en-US/sessions/BRK409) |
-| 3&nbsp;·&nbsp;Lab | LAB724 | [Govern your estate with Azure Arc and Azure Resource Manager MCP](https://ignite.microsoft.com/en-US/sessions/1787856876735001h76I-1791906995526001aKCt) |
+| 3&nbsp;·&nbsp;Lab | LAB724 | [Govern your estate with Azure Arc and Azure Resource Manager MCP](https://github.com/microsoft/ignite26-LAB724) |
 
 <a id="lab721"></a>
 
@@ -185,7 +185,7 @@ Design Azure workloads to survive zone and region failures, then drill the failo
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK445 | [Architecting for end-to-end resiliency on Azure](https://ignite.microsoft.com/en-US/sessions/BRK445) |
 | 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK416** [Drive modern operations with Azure Monitor](https://ignite.microsoft.com/en-US/sessions/BRK416)<br>**BRK417** [Scale operations, not toil, with your AI SRE teammate](https://ignite.microsoft.com/en-US/sessions/BRK417)<br>**BRK437** [Learning from disruption: Resilience against force majeure](https://ignite.microsoft.com/en-US/sessions/BRK437) |
-| 3&nbsp;·&nbsp;Lab | LAB721 | [Hands-on with the resiliency in Azure: Assess, recommend, recover](https://ignite.microsoft.com/en-US/sessions/1787856876237001hJew-1791588106203001CMki) |
+| 3&nbsp;·&nbsp;Lab | LAB721 | [Hands-on with the resiliency in Azure: Assess, recommend, recover](https://github.com/microsoft/ignite26-LAB721) |
 
 <a id="lab691"></a>
 
@@ -199,7 +199,7 @@ Map the routes into OneLake with Fabric Data Factory: shortcuts, mirroring, Copy
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK353 | [AI-ready data integration with Fabric Data Factory](https://ignite.microsoft.com/en-US/sessions/BRK353) |
 | 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK365** [Build self-optimizing AI agents with Azure Cosmos DB and Fabric](https://ignite.microsoft.com/en-US/sessions/BRK365)<br>**BRK372** [Where agents meet analytics: Build with SQL Database in Fabric](https://ignite.microsoft.com/en-US/sessions/BRK372)<br>**BRK354** [Migrate to Microsoft Fabric: Modernize your data estate](https://ignite.microsoft.com/en-US/sessions/BRK354)<br>**BRK364** [Powering AI with Azure Databricks, Foundry, Fabric, and Copilot](https://ignite.microsoft.com/en-US/sessions/BRK364) |
-| 3&nbsp;·&nbsp;Lab | LAB691 | [Build an AI-ready data foundation with Microsoft OneLake](https://ignite.microsoft.com/en-US/sessions/1787856874778001hgWY-1791827439677001JIdC) |
+| 3&nbsp;·&nbsp;Lab | LAB691 | [Build an AI-ready data foundation with Microsoft OneLake](https://github.com/microsoft/ignite26-LAB691) |
 
 <a id="lab712"></a>
 
@@ -213,7 +213,7 @@ Tighten daily posture in Intune with a 3-day patch target, Hotpatch by default a
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK404 | [What’s New in Intune: Secure, Patch, and Scale](https://ignite.microsoft.com/en-US/sessions/BRK404) |
 | 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK398** [From Prevention to Recovery: Building a More Resilient Windows Estate](https://ignite.microsoft.com/en-US/sessions/BRK398)<br>**BRK405** [What's new in Windows security: Start secure, protect what matters, prepare for the AI era](https://ignite.microsoft.com/en-US/sessions/BRK405)<br>**BRK322** [Stay ahead of endpoint risk with AI-powered discovery and remediation](https://ignite.microsoft.com/en-US/sessions/BRK322)<br>**BRK407** [What's new in Windows Management](https://ignite.microsoft.com/en-US/sessions/BRK407) |
-| 3&nbsp;·&nbsp;Lab | LAB712 | [Strengthen endpoint protection from onboarding to offboarding](https://ignite.microsoft.com/en-US/sessions/1787856875910001hWNm-1791828702039001Fiby) |
+| 3&nbsp;·&nbsp;Lab | LAB712 | [Strengthen endpoint protection from onboarding to offboarding](https://github.com/microsoft/ignite26-LAB712) |
 
 <a id="lab670"></a>
 
@@ -227,7 +227,7 @@ See what Work IQ, Fabric IQ, Foundry IQ and Web IQ each bring to an agent, with 
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK301 | [Building context-aware agents with Microsoft IQ](https://ignite.microsoft.com/en-US/sessions/BRK301) |
 | 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK300** [Building agentic retrieval: From DIY to Foundry IQ](https://ignite.microsoft.com/en-US/sessions/BRK300)<br>**BRK310** [The evaluation loop for Microsoft IQ](https://ignite.microsoft.com/en-US/sessions/BRK310)<br>**BRK297** [The shift from RAG to context: Grounding agents with Foundry IQ](https://ignite.microsoft.com/en-US/sessions/BRK297) |
-| 3&nbsp;·&nbsp;Lab | LAB670 | [Build your first Microsoft IQ playbook](https://ignite.microsoft.com/en-US/sessions/1787856872989001h5Qx-1791824138060001olgl) |
+| 3&nbsp;·&nbsp;Lab | LAB670 | [Build your first Microsoft IQ playbook](https://github.com/microsoft/ignite26-LAB670) |
 
 ## Content Use and Adaptation
 
