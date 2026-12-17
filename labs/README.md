@@ -13,14 +13,14 @@ Use this guide to prepare, facilitate, and troubleshoot instructor-led labs. Lab
 | Format | Instructor-led experiences delivered through Skillable |
 | Typical duration | Approximately 75 minutes per lab |
 | Standard format | Two breakouts and one technical lab |
-| Selection | Each content pack includes one preset lab |
+| Selection | Each content pack includes one preset lab unless the content pack page notes otherwise |
 | Azure credits | Attendees do not need Azure credits |
 | Advance account prerequisites | No existing Microsoft account, other pre-established account, or customer access is required; attendees do not need to complete account-related prerequisites in advance |
 | Access steps | Follow the Ignite-specific Skillable instructions supplied with the approved lab resources |
 
 ## Lab Options
 
-Each [content pack](../content-catalog/README.md) includes one preset lab. Instructor and attendee guides, Ignite-specific support contacts, and support hours are pending. Track availability in the [resource directory](../resources/README.md).
+Each [content pack](../content-catalog/README.md) includes one preset lab unless the content pack page notes otherwise. Instructor and attendee guides, Ignite-specific support contacts, and support hours are pending. Track availability in the [resource directory](../resources/README.md).
 
 ## Understand the Skillable Environment
 
