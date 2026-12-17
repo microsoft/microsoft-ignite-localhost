@@ -11,7 +11,7 @@ Ignite //localhost uses an intentionally curated content selection from the Igni
 
 **Hero content packs** feature our most popular Ignite content that intentionally builds from start to finish. For most audiences, the hero content packs will provide the best balance of latest Ignite topic news, technical depth, and relevance to IT practitioners.
 
-**Specialist content packs** shift the focus to specific solutions or workloads that may not be as broadly applicable across all audiences. The specialist content pack enables you to pick the second breakout based on your expected audience.
+**Specialist content packs** shift the focus to specific solutions or workloads to go deep on. The specialist content packs contain more alternative choices for you to select based on your expected audience.
 
 ## Standard pack format
 
@@ -24,9 +24,9 @@ Ignite //localhost uses an intentionally curated content selection from the Igni
 
 | Hero Content Packs | Specialist Content Packs |
 |---|---|
-| [Agent Platform — Microsoft Foundry](#agent-platform--microsoft-foundry) | [Cloud & AI — Windows Server + Azure Arc](#cloud--ai--windows-server--azure-arc) |
-| [Agent Platform — Copilot Studio](#agent-platform--copilot-studio) | [Cloud & AI — Azure Resiliency](#cloud--ai--azure-resiliency) |
-| [Agentic Business Applications — Copilot Managed Runtime](#agentic-business-applications--copilot-managed-runtime) | [Data — Microsoft Fabric](#data--microsoft-fabric) |
+| [Agent Platform — Microsoft Foundry](#agent-platform--microsoft-foundry) | [Data — Microsoft Fabric](#data--microsoft-fabric) |
+| [Agent Platform — Copilot Studio](#agent-platform--copilot-studio) | [Cloud & AI — Windows Server + Azure Arc](#cloud--ai--windows-server--azure-arc) |
+| [Agentic Business Applications — Copilot Managed Runtime](#agentic-business-applications--copilot-managed-runtime) | [Cloud & AI — Azure Resiliency](#cloud--ai--azure-resiliency) |
 | [Security — Secure and Govern Copilot](#security--secure-and-govern-copilot) | [Windows — Manage and Secure Windows](#windows--manage-and-secure-windows) |
 | [Security — Microsoft Defender + Agent 365](#security--microsoft-defender--agent-365) | [Microsoft IQ](#microsoft-iq) |
 | [Copilot — Copilot Cowork](#copilot--copilot-cowork) |  |
@@ -159,6 +159,20 @@ Watch Copilot Cowork plan and run multi-step work with skills, plugins, browser 
 
 ## Specialist Content Packs
 
+<a id="lab691"></a>
+
+### Data — Microsoft Fabric
+
+Map the routes into OneLake with Fabric Data Factory: shortcuts, mirroring, Copy job, Eventstreams and 170+ connectors. Then pick the source your audience runs: Cosmos DB, SQL database in Fabric, Synapse or Azure Databricks. Attendees connect sources, use zero-copy access, share data and apply governance.
+
+**Recommended run order**
+
+| Step | Code | Session |
+|---|---|---|
+| 1&nbsp;·&nbsp;Breakout | BRK353 | [AI-ready data integration with Fabric Data Factory](https://ignite.microsoft.com/en-US/sessions/BRK353) |
+| 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK365** [Build self-optimizing AI agents with Azure Cosmos DB and Fabric](https://ignite.microsoft.com/en-US/sessions/BRK365)<br>**BRK372** [Where agents meet analytics: Build with SQL Database in Fabric](https://ignite.microsoft.com/en-US/sessions/BRK372)<br>**BRK354** [Migrate to Microsoft Fabric: Modernize your data estate](https://ignite.microsoft.com/en-US/sessions/BRK354)<br>**BRK364** [Powering AI with Azure Databricks, Foundry, Fabric, and Copilot](https://ignite.microsoft.com/en-US/sessions/BRK364) |
+| 3&nbsp;·&nbsp;Lab | LAB691 | [Build an AI-ready data foundation with Microsoft OneLake](https://github.com/microsoft/ignite26-LAB691) |
+
 <a id="lab724"></a>
 
 ### Cloud & AI — Windows Server + Azure Arc
@@ -188,20 +202,6 @@ Design Azure workloads to survive zone and region failures, then drill the failo
 | 1&nbsp;·&nbsp;Breakout | BRK445 | [Architecting for end-to-end resiliency on Azure](https://ignite.microsoft.com/en-US/sessions/BRK445) |
 | 2&nbsp;·&nbsp;Breakout<br>3&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;two | **BRK416** [Drive modern operations with Azure Monitor](https://ignite.microsoft.com/en-US/sessions/BRK416)<br>**BRK417** [Scale operations, not toil, with your AI SRE teammate](https://ignite.microsoft.com/en-US/sessions/BRK417)<br>**BRK437** [Learning from disruption: Resilience against force majeure](https://ignite.microsoft.com/en-US/sessions/BRK437) |
 
-<a id="lab691"></a>
-
-### Data — Microsoft Fabric
-
-Map the routes into OneLake with Fabric Data Factory: shortcuts, mirroring, Copy job, Eventstreams and 170+ connectors. Then pick the source your audience runs: Cosmos DB, SQL database in Fabric, Synapse or Azure Databricks. Attendees connect sources, use zero-copy access, share data and apply governance.
-
-**Recommended run order**
-
-| Step | Code | Session |
-|---|---|---|
-| 1&nbsp;·&nbsp;Breakout | BRK353 | [AI-ready data integration with Fabric Data Factory](https://ignite.microsoft.com/en-US/sessions/BRK353) |
-| 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK365** [Build self-optimizing AI agents with Azure Cosmos DB and Fabric](https://ignite.microsoft.com/en-US/sessions/BRK365)<br>**BRK372** [Where agents meet analytics: Build with SQL Database in Fabric](https://ignite.microsoft.com/en-US/sessions/BRK372)<br>**BRK354** [Migrate to Microsoft Fabric: Modernize your data estate](https://ignite.microsoft.com/en-US/sessions/BRK354)<br>**BRK364** [Powering AI with Azure Databricks, Foundry, Fabric, and Copilot](https://ignite.microsoft.com/en-US/sessions/BRK364) |
-| 3&nbsp;·&nbsp;Lab | LAB691 | [Build an AI-ready data foundation with Microsoft OneLake](https://github.com/microsoft/ignite26-LAB691) |
-
 <a id="lab712"></a>
 
 ### Windows — Manage and Secure Windows
@@ -221,7 +221,7 @@ Tighten daily posture in Intune with a 3-day patch target, Hotpatch by default a
 
 ### Microsoft IQ
 
-See what Work IQ, Fabric IQ, Foundry IQ and Web IQ each bring to an agent, with governance built in. Then pick the depth your audience wants, from hand-coded retrieval and grounding with Foundry IQ to the evaluation loop.
+See what Work IQ, Fabric IQ, Foundry IQ and Web IQ each bring to an agent and how governance is built in. Then go deeper on hand-coded retrieval, grounding with Foundry IQ, web search with Web IQ or the evaluation loop.
 
 *Note - This content pack does not include a technical lab. We recommend running three breakouts.*
 
@@ -230,7 +230,7 @@ See what Work IQ, Fabric IQ, Foundry IQ and Web IQ each bring to an agent, with 
 | Step | Code | Session |
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK301 | [Building context-aware agents with Microsoft IQ](https://ignite.microsoft.com/en-US/sessions/BRK301) |
-| 2&nbsp;·&nbsp;Breakout<br>3&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;two | **BRK300** [Building agentic retrieval: From DIY to Foundry IQ](https://ignite.microsoft.com/en-US/sessions/BRK300)<br>**BRK310** [The evaluation loop for Microsoft IQ](https://ignite.microsoft.com/en-US/sessions/BRK310)<br>**BRK297** [The shift from RAG to context: Grounding agents with Foundry IQ](https://ignite.microsoft.com/en-US/sessions/BRK297) |
+| 2&nbsp;·&nbsp;Breakout<br>3&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;two | **BRK300** [Building agentic retrieval: From DIY to Foundry IQ](https://ignite.microsoft.com/en-US/sessions/BRK300)<br>**BRK310** [The evaluation loop for Microsoft IQ](https://ignite.microsoft.com/en-US/sessions/BRK310)<br>**BRK297** [The shift from RAG to context: Grounding agents with Foundry IQ](https://ignite.microsoft.com/en-US/sessions/BRK297)<br>**BRK295** [Web IQ: The new search engine for agents](https://ignite.microsoft.com/en-US/sessions/BRK295) |
 
 ## Content Use and Adaptation
 
