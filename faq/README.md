@@ -127,7 +127,7 @@ Yes. Hosts may translate or localize Microsoft-provided content for their commun
 
 ### What is the standard delivery format?
 
-The standard delivery format is two breakouts and one technical lab. Each content pack includes one preset lab. See the [lab guide](../labs/README.md).
+The standard delivery format is two breakouts and one technical lab. Each content pack includes one preset lab unless the content pack page notes otherwise. See the [lab guide](../labs/README.md).
 
 ### How should I prepare for labs?
 

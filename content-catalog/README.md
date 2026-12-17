@@ -26,7 +26,7 @@ Ignite //localhost uses an intentionally curated content selection from the Igni
 |---|---|
 | [Agent Platform — Microsoft Foundry](#agent-platform--microsoft-foundry) | [Cloud & AI — Windows Server + Azure Arc](#cloud--ai--windows-server--azure-arc) |
 | [Agent Platform — Copilot Studio](#agent-platform--copilot-studio) | [Cloud & AI — Azure Resiliency](#cloud--ai--azure-resiliency) |
-| [Agentic Business Applications — Copilot Managed Runtime](#agentic-business-applications--copilot-managed-runtime) | [Data — Microsoft OneLake](#data--microsoft-onelake) |
+| [Agentic Business Applications — Copilot Managed Runtime](#agentic-business-applications--copilot-managed-runtime) | [Data — Microsoft Fabric](#data--microsoft-fabric) |
 | [Security — Secure and Govern Copilot](#security--secure-and-govern-copilot) | [Windows — Manage and Secure Windows](#windows--manage-and-secure-windows) |
 | [Security — Microsoft Defender + Agent 365](#security--microsoft-defender--agent-365) | [Microsoft IQ](#microsoft-iq) |
 | [Copilot — Copilot Cowork](#copilot--copilot-cowork) |  |
@@ -163,7 +163,7 @@ Watch Copilot Cowork plan and run multi-step work with skills, plugins, browser 
 
 ### Cloud & AI — Windows Server + Azure Arc
 
-Catch up on Windows Server, from hotpatching and in-place upgrades to the 2016 end of support. Then pick your audience's next step, from Azure Arc and VMware exits to App Service and migration planning. Attendees bring servers under Azure Arc, query them through the Azure Resource Manager MCP Server and turn on Extended Security Updates for Windows Server 2016.
+Catch up on Windows Server, from hotpatching and in-place upgrades to the 2016 end of support. Then pick your audience's next step, from Azure Arc and VMware exits to App Service and migration planning with Azure Catalyst. Attendees bring servers under Azure Arc, query them through the Azure Resource Manager MCP Server and turn on Extended Security Updates for Windows Server 2016.
 
 **Recommended run order**
 
@@ -177,19 +177,20 @@ Catch up on Windows Server, from hotpatching and in-place upgrades to the 2016 e
 
 ### Cloud & AI — Azure Resiliency
 
-Design Azure workloads to survive zone and region failures, then drill the failover. Then pick how your audience runs operations: Azure Monitor and the Observability Agent, Azure SRE Agent, or lessons from major disruptions. Attendees set RTO and RPO goals for a workload, apply the recommendations and run a clean-room recovery.
+Design Azure workloads to survive zone and region failures, then drill the failover. Then pick how your audience runs operations: Azure Monitor and the Observability Agent, Azure SRE Agent, or lessons from major disruptions.
+
+*Note - This content pack does not include a technical lab. We recommend running three breakouts.*
 
 **Recommended run order**
 
 | Step | Code | Session |
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK445 | [Architecting for end-to-end resiliency on Azure](https://ignite.microsoft.com/en-US/sessions/BRK445) |
-| 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK416** [Drive modern operations with Azure Monitor](https://ignite.microsoft.com/en-US/sessions/BRK416)<br>**BRK417** [Scale operations, not toil, with your AI SRE teammate](https://ignite.microsoft.com/en-US/sessions/BRK417)<br>**BRK437** [Learning from disruption: Resilience against force majeure](https://ignite.microsoft.com/en-US/sessions/BRK437) |
-| 3&nbsp;·&nbsp;Lab | LAB721 | [Hands-on with the resiliency in Azure: Assess, recommend, recover](https://github.com/microsoft/ignite26-LAB721) |
+| 2&nbsp;·&nbsp;Breakout<br>3&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;two | **BRK416** [Drive modern operations with Azure Monitor](https://ignite.microsoft.com/en-US/sessions/BRK416)<br>**BRK417** [Scale operations, not toil, with your AI SRE teammate](https://ignite.microsoft.com/en-US/sessions/BRK417)<br>**BRK437** [Learning from disruption: Resilience against force majeure](https://ignite.microsoft.com/en-US/sessions/BRK437) |
 
 <a id="lab691"></a>
 
-### Data — Microsoft OneLake
+### Data — Microsoft Fabric
 
 Map the routes into OneLake with Fabric Data Factory: shortcuts, mirroring, Copy job, Eventstreams and 170+ connectors. Then pick the source your audience runs: Cosmos DB, SQL database in Fabric, Synapse or Azure Databricks. Attendees connect sources, use zero-copy access, share data and apply governance.
 
@@ -205,29 +206,31 @@ Map the routes into OneLake with Fabric Data Factory: shortcuts, mirroring, Copy
 
 ### Windows — Manage and Secure Windows
 
-Tighten daily posture in Intune with a 3-day patch target, Hotpatch by default and AI-assisted remediation. Then pick the angle your audience cares about most: recovery, Windows security, endpoint risk or Windows management. Attendees onboard, protect and offboard devices with Intune and Defender.
+Tighten daily posture in Intune with a 3-day patch target, Hotpatch by default and AI-assisted remediation. Then pick the angle your audience cares about most: recovery, Windows security, endpoint risk or Windows management.
+
+*Note - This content pack does not include a technical lab. We recommend running three breakouts.*
 
 **Recommended run order**
 
 | Step | Code | Session |
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK404 | [What’s New in Intune: Secure, Patch, and Scale](https://ignite.microsoft.com/en-US/sessions/BRK404) |
-| 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK398** [From Prevention to Recovery: Building a More Resilient Windows Estate](https://ignite.microsoft.com/en-US/sessions/BRK398)<br>**BRK405** [What's new in Windows security: Start secure, protect what matters, prepare for the AI era](https://ignite.microsoft.com/en-US/sessions/BRK405)<br>**BRK322** [Stay ahead of endpoint risk with AI-powered discovery and remediation](https://ignite.microsoft.com/en-US/sessions/BRK322)<br>**BRK407** [What's new in Windows Management](https://ignite.microsoft.com/en-US/sessions/BRK407) |
-| 3&nbsp;·&nbsp;Lab | LAB712 | [Strengthen endpoint protection from onboarding to offboarding](https://github.com/microsoft/ignite26-LAB712) |
+| 2&nbsp;·&nbsp;Breakout<br>3&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;two | **BRK398** [From Prevention to Recovery: Building a More Resilient Windows Estate](https://ignite.microsoft.com/en-US/sessions/BRK398)<br>**BRK405** [What's new in Windows security: Start secure, protect what matters, prepare for the AI era](https://ignite.microsoft.com/en-US/sessions/BRK405)<br>**BRK322** [Stay ahead of endpoint risk with AI-powered discovery and remediation](https://ignite.microsoft.com/en-US/sessions/BRK322)<br>**BRK407** [What's new in Windows Management](https://ignite.microsoft.com/en-US/sessions/BRK407) |
 
 <a id="lab670"></a>
 
 ### Microsoft IQ
 
-See what Work IQ, Fabric IQ, Foundry IQ and Web IQ each bring to an agent, with governance built in. Then pick the depth your audience wants, from hand-coded retrieval and grounding with Foundry IQ to the evaluation loop. Attendees build a Microsoft IQ playbook that organizes, governs and publishes business context for reuse.
+See what Work IQ, Fabric IQ, Foundry IQ and Web IQ each bring to an agent, with governance built in. Then pick the depth your audience wants, from hand-coded retrieval and grounding with Foundry IQ to the evaluation loop.
+
+*Note - This content pack does not include a technical lab. We recommend running three breakouts.*
 
 **Recommended run order**
 
 | Step | Code | Session |
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK301 | [Building context-aware agents with Microsoft IQ](https://ignite.microsoft.com/en-US/sessions/BRK301) |
-| 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK300** [Building agentic retrieval: From DIY to Foundry IQ](https://ignite.microsoft.com/en-US/sessions/BRK300)<br>**BRK310** [The evaluation loop for Microsoft IQ](https://ignite.microsoft.com/en-US/sessions/BRK310)<br>**BRK297** [The shift from RAG to context: Grounding agents with Foundry IQ](https://ignite.microsoft.com/en-US/sessions/BRK297) |
-| 3&nbsp;·&nbsp;Lab | LAB670 | [Build your first Microsoft IQ playbook](https://github.com/microsoft/ignite26-LAB670) |
+| 2&nbsp;·&nbsp;Breakout<br>3&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;two | **BRK300** [Building agentic retrieval: From DIY to Foundry IQ](https://ignite.microsoft.com/en-US/sessions/BRK300)<br>**BRK310** [The evaluation loop for Microsoft IQ](https://ignite.microsoft.com/en-US/sessions/BRK310)<br>**BRK297** [The shift from RAG to context: Grounding agents with Foundry IQ](https://ignite.microsoft.com/en-US/sessions/BRK297) |
 
 ## Content Use and Adaptation
 

@@ -24,7 +24,7 @@ The standard format is two 45-minute breakouts and one 75-minute technical lab. 
 
 The suggested event duration is 3 to 4 hours. Include arrivals, transitions, breaks, Q&A, and networking.
 
-Each content pack includes one preset lab.
+Each content pack includes one preset lab unless the content pack page notes otherwise.
 
 ## Promote Using Approved Materials
 
