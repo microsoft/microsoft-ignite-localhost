@@ -16,7 +16,7 @@ This directory tracks resources for the full host journey. Items not yet availab
 | Program overview briefing | Understand the host lifecycle | Pending |
 | Know Before You Host deck and recording | Prepare venue, content, labs, delivery, and closeout | Session dates, deck, and recording pending confirmation |
 | [Microsoft Ignite content packs](../content-catalog/README.md) | Choose a content pack | Available (finalized) |
-| Host lab request form | Confirm the preset lab you plan to run | Link pending |
+| [Host lab request form](https://sponsors.plainsight.app/s/MFtRB1NJRCTI) | Confirm the preset lab you plan to run | Available |
 | Skillable instructor and attendee guides | Prepare and facilitate labs | Pending |
 | Skillable support details | Resolve platform access and lab issues | Contact [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com) for now; Ignite-specific contact, hours, and escalation are pending |
 | Social toolkit | Promote using approved branding | localhost Teams channel, or request it from [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com) |

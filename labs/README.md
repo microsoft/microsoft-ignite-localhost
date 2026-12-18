@@ -32,7 +32,7 @@ Hosted Skillable environments are intended for use during the in-person events a
 
 ## Prepare Before Event Day
 
-Once the form is available, hosts must submit the completed lab request form to [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com) to confirm the preset lab they plan to run. The form link is pending.
+Hosts must submit the [lab request form](https://sponsors.plainsight.app/s/MFtRB1NJRCTI) to confirm the preset lab they plan to run. Hands-on labs are provisioned only for events approved by the program team, and submitting the form does not constitute event approval.
 
 1. **Confirm assignments and access.** Watch for instructor credentials, lab assignments, access links, and training keys. The program team will confirm the communications schedule.
 2. **Read the full instructions.** Understand objectives, attendee flow, timing, prerequisites, and restrictions.
