@@ -46,8 +46,8 @@ This resource hub is the starting point for hosting an event, preparing to deliv
 | Format | Free, fully in-person events; 3 to 4 hours suggested |
 | Attendance | Full reimbursement requires at least 30 in-person attendees; smaller events can participate with reduced reimbursement assessed case by case |
 | Registration | Microsoft creates the official Meetup draft after approval; the host completes, publishes, and maintains it |
-| Breakouts | Two curated Ignite sessions, approximately 45 minutes each |
-| Lab | One instructor-led Skillable experience, approximately 75 minutes |
+| Breakouts | Two curated Ignite sessions (three if your content pack has no lab), approximately 45 minutes each |
+| Lab | One instructor-led Skillable experience, approximately 75 minutes, when your content pack includes a lab |
 | Funding | Up to $500 USD for eligible food and beverage and/or venue costs, subject to requirements and approval |
 | Program support | [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com) |
 
@@ -56,7 +56,7 @@ This resource hub is the starting point for hosting an event, preparing to deliv
 1. **Apply.** Submit your [host application](https://sponsors.plainsight.app/s/hjdZd43-N4kG) by December 30, 2026, and save the unique link provided afterward.
 2. **Confirm your venue.** Without a confirmed venue, your application remains pending. If you select **No** for the venue question, the team will send you a separate form. Once your venue is confirmed, [update the same application](docs/02-apply-and-approval.md#if-your-application-is-pending-a-venue) and resubmit by January 8, 2027.
 3. **Get approved.** Microsoft reviews the application and communicates the outcome. After approval, Microsoft creates an unpublished Meetup draft and invites you as co-host. 
-4. **Prepare.** Join the official Microsoft Ignite //localhost Meetup group with the link Microsoft provides upon application approval, then complete your event page, agenda, speakers, and communications. Publish only after Microsoft authorizes publication. Prepare your selected content pack for the standard format of two breakouts and one technical lab.
+4. **Prepare.** Join the official Microsoft Ignite //localhost Meetup group with the link Microsoft provides upon application approval, then complete your event page, agenda, speakers, and communications. Publish only after Microsoft authorizes publication. Prepare your selected content pack following its recommended run order.
 5. **Deliver.** Welcome attendees, record actual attendance, facilitate learning, and document results.
 6. **Close out.** Share follow-up resources and submit reporting and reimbursement documentation within 5 days of the event and no later than February 20, 2027.
 

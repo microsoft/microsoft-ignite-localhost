@@ -15,8 +15,8 @@ Ignite //localhost uses an intentionally curated content selection from the Igni
 
 ## Standard pack format
 
-- **Format:** Two 45-minute breakouts followed by one 75-minute technical lab
-- **Learning time:** About 2 hours 45 minutes
+- **Format:** Two 45-minute breakouts followed by one 75-minute technical lab. Content packs without a lab run three 45-minute breakouts.
+- **Learning time:** About 2 hours 45 minutes with a lab, or about 2 hours 15 minutes with three breakouts
 - **Event length:** About 4 hours, including time for a welcome, breaks, questions, and regular community discussion
 - **Questions or challenges:** [localhostevents@microsoft.com](mailto:localhostevents@microsoft.com)
 
@@ -82,7 +82,9 @@ See where agents end and workflows begin in Copilot Studio, built live from star
 
 ### Agentic Business Applications — Copilot Managed Runtime
 
-Apps now come from Cowork, Copilot Studio, Lovable and VS Code, and Copilot Managed Runtime brings them under one set of admin controls. Then widen the lens to the operating model: environments, ALM, monitoring and cost. Attendees take an app from development toward governed enterprise deployment.
+Apps now come from Cowork, Copilot Studio, Lovable and VS Code, and Copilot Managed Runtime brings them under one set of admin controls. Then widen the lens to the operating model: environments, ALM, monitoring and cost. Finish with the angle your audience cares about most: business process transformation, what's new in Copilot Studio, or governance and FinOps.
+
+*Note - This content pack does not include a technical lab. We recommend running three breakouts.*
 
 **Recommended run order**
 
@@ -90,19 +92,15 @@ Apps now come from Cowork, Copilot Studio, Lovable and VS Code, and Copilot Mana
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK378 | [Host apps from anywhere with the new Copilot Managed Runtime](https://ignite.microsoft.com/en-US/sessions/BRK378) |
 | 2&nbsp;·&nbsp;Breakout | BRK382 | [Deploy solutions at scale with Power Platform or Copilot Managed Runtime](https://ignite.microsoft.com/en-US/sessions/BRK382) |
-| 3&nbsp;·&nbsp;Lab | LAB668 | [Host apps from anywhere with the new Copilot Managed Runtime](https://github.com/microsoft/ignite26-LAB668) |
-
-**Alternates for BRK382**
-
-- **BRK265** [Apps and agents: Business process transformation in Copilot Studio](https://ignite.microsoft.com/en-US/sessions/BRK265)
-- **BRK267** [What's new in Copilot Studio](https://ignite.microsoft.com/en-US/sessions/BRK267)
-- **BRK262** [Scale agents, not risk: Governance and FinOps for the enterprise](https://ignite.microsoft.com/en-US/sessions/BRK262)
+| 3&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK265** [Apps and agents: Business process transformation in Copilot Studio](https://ignite.microsoft.com/en-US/sessions/BRK265)<br>**BRK267** [What's new in Copilot Studio](https://ignite.microsoft.com/en-US/sessions/BRK267)<br>**BRK262** [Scale agents, not risk: Governance and FinOps for the enterprise](https://ignite.microsoft.com/en-US/sessions/BRK262) |
 
 <a id="lab685"></a>
 
 ### Security — Secure and Govern Copilot
 
-Find overshared sensitive data with Purview data risk assessments and DLP for Copilot. Build a labeling strategy that encrypts and auto-labels at scale, then watch Copilot answer from an unlabeled file but not an encrypted one. Attendees assess oversharing, apply labels and policies, and validate Copilot against them.
+Find overshared sensitive data with Purview data risk assessments and DLP for Copilot. Build a labeling strategy that encrypts and auto-labels at scale, then watch Copilot answer from an unlabeled file but not an encrypted one. Finish with the angle your audience cares about most: data exposure risk, sensitive data protection, or AI adoption with Purview.
+
+*Note - This content pack does not include a technical lab. We recommend running three breakouts.*
 
 **Recommended run order**
 
@@ -110,13 +108,7 @@ Find overshared sensitive data with Purview data risk assessments and DLP for Co
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK211 | [Secure and Govern Microsoft Copilot Chat and Cowork](https://ignite.microsoft.com/en-US/sessions/BRK211) |
 | 2&nbsp;·&nbsp;Breakout | BRK347 | [Microsoft Purview: Scale data protection with sensitivity labels](https://ignite.microsoft.com/en-US/sessions/BRK347) |
-| 3&nbsp;·&nbsp;Lab | LAB685 | [Deploy Copilot with confidence: Find & protect exposed sensitive data](https://github.com/microsoft/ignite26-LAB685) |
-
-**Alternates for BRK347**
-
-- **BRK329** [Get your data AI-ready: Discover & mitigate data exposure risks](https://ignite.microsoft.com/en-US/sessions/BRK329)
-- **BRK348** [Microsoft Purview: From understanding sensitive data to protecting it](https://ignite.microsoft.com/en-US/sessions/BRK348)
-- **BRK346** [Protect data and accelerate AI adoption with Microsoft Purview](https://ignite.microsoft.com/en-US/sessions/BRK346)
+| 3&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK329** [Get your data AI-ready: Discover & mitigate data exposure risks](https://ignite.microsoft.com/en-US/sessions/BRK329)<br>**BRK348** [Microsoft Purview: From understanding sensitive data to protecting it](https://ignite.microsoft.com/en-US/sessions/BRK348)<br>**BRK346** [Protect data and accelerate AI adoption with Microsoft Purview](https://ignite.microsoft.com/en-US/sessions/BRK346) |
 
 <a id="lab684"></a>
 
@@ -143,7 +135,9 @@ Get the agent estate under control with Agent 365: clean up ownerless agents, as
 
 ### Copilot — Copilot Cowork
 
-Watch Copilot Cowork plan and run multi-step work with skills, plugins, browser automation and scheduled follow-ups. Then connect enterprise systems through Copilot connectors and MCP, with admin controls and Purview audit. Attendees turn a real process into a skill and leave with one ready to publish.
+Watch Copilot Cowork plan and run multi-step work with skills, plugins, browser automation and scheduled follow-ups. Then connect enterprise systems through Copilot connectors and MCP, with admin controls and Purview audit. Finish with the angle your audience cares about most: plugins, follow-through with Autopilot, or securing and governing Copilot Chat and Cowork.
+
+*Note - This content pack does not include a technical lab. We recommend running three breakouts.*
 
 **Recommended run order**
 
@@ -151,13 +145,7 @@ Watch Copilot Cowork plan and run multi-step work with skills, plugins, browser 
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK205 | [Beyond Chat: Delegate Complex Work with Copilot Cowork](https://ignite.microsoft.com/en-US/sessions/BRK205) |
 | 2&nbsp;·&nbsp;Breakout | BRK220 | [Copilot Connectors: Unlock your enterprise knowledge and workflows](https://ignite.microsoft.com/en-US/sessions/BRK220) |
-| 3&nbsp;·&nbsp;Lab | LAB652 | [Delegate complex work: Hands-on with Copilot Cowork](https://github.com/microsoft/ignite26-LAB652) |
-
-**Alternates for BRK220**
-
-- **BRK237** [Plugins for Copilot: build once, govern once, use everywhere](https://ignite.microsoft.com/en-US/sessions/BRK237)
-- **BRK202** [Automate the Follow-Through with Autopilot](https://ignite.microsoft.com/en-US/sessions/BRK202)
-- **BRK211** [Secure and Govern Microsoft Copilot Chat and Cowork](https://ignite.microsoft.com/en-US/sessions/BRK211)
+| 3&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK237** [Plugins for Copilot: build once, govern once, use everywhere](https://ignite.microsoft.com/en-US/sessions/BRK237)<br>**BRK202** [Automate the Follow-Through with Autopilot](https://ignite.microsoft.com/en-US/sessions/BRK202)<br>**BRK211** [Secure and Govern Microsoft Copilot Chat and Cowork](https://ignite.microsoft.com/en-US/sessions/BRK211) |
 
 ## Specialist Content Packs
 
@@ -180,15 +168,16 @@ Map the routes into OneLake with Fabric Data Factory: shortcuts, mirroring, Copy
 
 ### Cloud & AI — Windows Server + Azure Arc
 
-Catch up on Windows Server, from hotpatching and in-place upgrades to the 2016 end of support. Then pick your audience's next step, from Azure Arc and VMware exits to App Service and migration planning with Azure Catalyst. Attendees bring servers under Azure Arc, query them through the Azure Resource Manager MCP Server and turn on Extended Security Updates for Windows Server 2016.
+Catch up on Windows Server, from hotpatching and in-place upgrades to the 2016 end of support. Then pick two next steps for your audience, from Azure Arc and VMware exits to App Service and migration planning with Azure Catalyst.
+
+*Note - This content pack does not include a technical lab. We recommend running three breakouts.*
 
 **Recommended run order**
 
 | Step | Code | Session |
 |---|---|---|
 | 1&nbsp;·&nbsp;Breakout | BRK418 | [What’s new and what’s next for Windows Server](https://ignite.microsoft.com/en-US/sessions/BRK418) |
-| 2&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;one | **BRK413** [Govern, secure, and operate anywhere with Azure Arc](https://ignite.microsoft.com/en-US/sessions/BRK413)<br>**BRK419** [From VMware to Hyper-V: Hyperscale virtualization in your datacenter](https://ignite.microsoft.com/en-US/sessions/BRK419)<br>**BRK449** [Modernize Windows Server apps with no code rewrite to App Service](https://ignite.microsoft.com/en-US/sessions/BRK449)<br>**BRK409** [Modernize faster with AI-powered discovery, planning, and execution](https://ignite.microsoft.com/en-US/sessions/BRK409) |
-| 3&nbsp;·&nbsp;Lab | LAB724 | [Govern your estate with Azure Arc and Azure Resource Manager MCP](https://github.com/microsoft/ignite26-LAB724) |
+| 2&nbsp;·&nbsp;Breakout<br>3&nbsp;·&nbsp;Breakout | Your&nbsp;pick:&nbsp;choose&nbsp;two | **BRK413** [Govern, secure, and operate anywhere with Azure Arc](https://ignite.microsoft.com/en-US/sessions/BRK413)<br>**BRK419** [From VMware to Hyper-V: Hyperscale virtualization in your datacenter](https://ignite.microsoft.com/en-US/sessions/BRK419)<br>**BRK449** [Modernize Windows Server apps with no code rewrite to App Service](https://ignite.microsoft.com/en-US/sessions/BRK449)<br>**BRK409** [Modernize faster with AI-powered discovery, planning, and execution](https://ignite.microsoft.com/en-US/sessions/BRK409) |
 
 <a id="lab721"></a>
 

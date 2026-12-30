@@ -20,7 +20,7 @@ Microsoft creates an unpublished draft after approval and invites you as a co-ho
 
 Choose a [curated content pack](../content-catalog/README.md) for your audience, using its recommended sessions or listed options. Content packs are finalized. If a lab becomes unavailable due to a technical issue, we’ll notify hosts and help them plan an alternative. See the [technical lab guide](../labs/README.md) for preparation.
 
-The standard format is two 45-minute breakouts and one 75-minute technical lab. **Each event can include only one lab session, so a breakout cannot be replaced with a second lab.** The learning activities take 2 hours 45 minutes.
+The standard format is two 45-minute breakouts and one 75-minute technical lab. **Each event can include only one lab session, so a breakout cannot be replaced with a second lab.** The learning activities take about 2 hours 45 minutes with a lab, or about 2 hours 15 minutes with three breakouts.
 
 The suggested event duration is 3 to 4 hours. Include arrivals, transitions, breaks, Q&A, and networking.
 
